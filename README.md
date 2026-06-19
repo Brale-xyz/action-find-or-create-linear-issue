@@ -50,7 +50,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Find or create a Linear Issue
-        uses: ctriolo/action-find-or-create-linear-issue@v1
+        uses: Brale-xyz/action-find-or-create-linear-issue@v1
         with:
           github-token: ${{secrets.GITHUB-TOKEN}}
           linear-api-key: ${{secrets.LINEAR_API_KEY}}
